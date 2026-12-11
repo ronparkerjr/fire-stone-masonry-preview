@@ -231,3 +231,7 @@ body .top .top-navigation > li > a[href]:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: -2px;
 }
+
+body .header .icon-box__title {
+  color: #686868;
+}
