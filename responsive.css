@@ -1,0 +1,197 @@
+/* Responsive adjustments for the Fire Stone Masonry layout. */
+body .hentry__content a[href^="mailto:"],
+body .header .icon-box__subtitle {
+  overflow-wrap: anywhere;
+}
+
+body .hentry__content img {
+  max-width: 100%;
+  height: auto;
+}
+
+body .header-form .btn,
+body .header__widgets .btn {
+  max-width: 100%;
+  white-space: normal;
+}
+
+body .header-form-wrap .header-form {
+  padding-bottom: 8px;
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+  body .header .icon-box {
+    margin-right: 12px;
+    padding-left: 12px;
+  }
+
+  body .header .icon-box__subtitle {
+    white-space: nowrap;
+  }
+
+  body .header__widgets .btn {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  body .jumbotron .jumbotron-content {
+    width: min(47%, 520px);
+    top: 90px;
+  }
+
+  body .jumbotron .header-form-wrap {
+    left: auto;
+    right: max(25px, calc((100% - 940px) / 2));
+    width: min(36%, 360px);
+    transform: translateY(-50%);
+  }
+
+  body .jumbotron .header-form-title {
+    font-size: 25px;
+    line-height: 1.15;
+  }
+}
+
+@media (max-width: 991px) {
+  body .header__container .header {
+    position: relative;
+  }
+
+  body .header__logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+
+  body .header__logo > a {
+    min-width: 0;
+  }
+
+  body .header__logo img {
+    width: min(100%, 205px);
+    height: auto;
+    margin: 0;
+  }
+
+  body .header__logo .navbar-toggle {
+    flex: none;
+    margin: 0;
+    min-height: 44px;
+  }
+
+  body .header .header__widgets {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 16px;
+    padding: 4px 0 12px;
+  }
+
+  body .header .header__widgets .icon-box {
+    margin: 0;
+    padding: 4px 0;
+    border: 0;
+  }
+
+  body .header .header__widgets .widget_text {
+    grid-column: 1 / -1;
+    padding-right: 54px;
+  }
+
+  body .header .header__navigation-widgets {
+    position: absolute;
+    right: 0;
+    bottom: 12px;
+    width: 44px;
+    padding: 0;
+  }
+
+  body .header__navigation-widgets .social-icons__link {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+  }
+
+  body .main-title {
+    padding: 28px 0;
+  }
+
+  body .main-title__primary,
+  body .jumbotron-content__title h1 {
+    font-size: clamp(27px, 5vw, 42px);
+    overflow-wrap: anywhere;
+  }
+
+  body .jumbotron .jumbotron-content {
+    padding: 22px 0;
+  }
+
+  body .jumbotron .jumbotron__control {
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+    top: clamp(20px, 10vw, 100px);
+  }
+
+  body .jumbotron .header-form-wrap {
+    position: static;
+    width: auto;
+    margin: 0;
+    padding: 0 15px 20px;
+    transform: none;
+  }
+
+  body .jumbotron .header-form {
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 12px 14px;
+    background: #fff;
+    border: 0;
+    box-shadow: none;
+    text-align: center;
+  }
+
+  body .jumbotron .header-form-title {
+    color: #1f425d;
+    font-size: clamp(22px, 4vw, 28px);
+    line-height: 1.15;
+    text-shadow: none;
+  }
+
+  body .jumbotron .btn {
+    margin: 6px 4px 6px 0;
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  body .advanced_floating_content .floating_content_full_details h3 {
+    font-size: clamp(16px, 4vw, 20px);
+    line-height: 1.2;
+    margin: 7px 0;
+  }
+
+  body .boxed-container {
+    padding-bottom: calc(40px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+@media (max-width: 575px) {
+  body .header .header__widgets .widget-icon-box:nth-child(3) {
+    grid-column: 1 / -1;
+  }
+
+  body .breadcrumbs a,
+  body .breadcrumbs span {
+    overflow-wrap: anywhere;
+  }
+
+  body .wpcf7 input:not([type="submit"]),
+  body .wpcf7 textarea {
+    width: 100%;
+    max-width: 100%;
+    font-size: 16px;
+  }
+}
+
