@@ -195,3 +195,39 @@ body .header-form-wrap .header-form {
   }
 }
 
+/* Keep the site-wide utility bar readable in every layout. */
+body .top {
+  background-color: #eaf0f4;
+  border-bottom-color: #ced9e1;
+  color: #233c50;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+body .top .top__tagline {
+  font-weight: 700;
+}
+
+body .top .top-navigation > li > a {
+  color: #233c50;
+  font-weight: 500;
+}
+
+body .top .top-navigation > li > a[href] {
+  color: #143650;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+body .top .top-navigation > li > a[href]:hover,
+body .top .top-navigation > li > a[href]:focus-visible {
+  color: #0a2234;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+body .top .top-navigation > li > a[href]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
