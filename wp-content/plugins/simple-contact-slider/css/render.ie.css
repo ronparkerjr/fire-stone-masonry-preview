@@ -1,0 +1,9 @@
+#contactable-inner span,
+#contactable-inner.contactable-loc-right span {
+    margin:  0 !important;
+    height: 44px;
+    line-height: 44px;
+    width: 102px;
+    -ms-filter: "progid:DXImageTransform.Microsoft.BasicImage(rotation=1)";
+    filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=1);
+}
