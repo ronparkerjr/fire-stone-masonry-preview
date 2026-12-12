@@ -343,3 +343,8 @@ body .header__navigation-widgets .social-icons__link:focus-visible {
     left: 30px;
   }
 }
+
+/* Tighten the gap between the service cards and the divider. */
+body #pg-7-1 {
+  margin-bottom: 16px;
+}
