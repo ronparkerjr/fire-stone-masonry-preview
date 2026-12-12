@@ -309,3 +309,37 @@ body .header__navigation-widgets .social-icons__link:focus-visible {
     box-shadow: inset 0 0 0 1px #d6e2ea, 0 0 0 3px rgba(234, 154, 55, 0.65);
   }
 }
+
+/* Align the homepage card links within each row. */
+@media (min-width: 781px) {
+  :is(#pg-7-0, #pg-7-1) > .panel-row-style {
+    display: flex;
+  }
+
+  :is(#pg-7-0, #pg-7-1) > .panel-row-style > .panel-grid-cell,
+  :is(#pg-7-0, #pg-7-1) .panel-grid-cell > .so-panel {
+    display: flex;
+    min-width: 0;
+  }
+
+  :is(#pg-7-0, #pg-7-1) .panel-grid-cell > .so-panel,
+  :is(#pg-7-0, #pg-7-1) :is(.featured-widget, .page-box--block) {
+    width: 100%;
+  }
+
+  :is(#pg-7-0, #pg-7-1) :is(.featured-widget, .page-box--block) {
+    position: relative;
+    padding-bottom: 60px;
+  }
+
+  :is(#pg-7-0, #pg-7-1) :is(.featured-widget, .page-box--block) a.read-more {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    line-height: 1.6;
+  }
+
+  #pg-7-0 .featured-widget a.read-more {
+    left: 30px;
+  }
+}
