@@ -235,3 +235,8 @@ body .top .top-navigation > li > a[href]:focus-visible {
 body .header .icon-box__title {
   color: #686868;
 }
+
+body .call-to-action .call-to-action__text {
+  color: #344b5c;
+  font-weight: 700;
+}
