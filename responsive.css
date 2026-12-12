@@ -379,3 +379,38 @@ body #pg-7-1 {
     flex: 1;
   }
 }
+
+/* Use the same container edges when the desktop navigation is fixed. */
+@media (min-width: 992px) {
+  body.is-sticky-nav {
+    --sticky-nav-gutter: calc((100% - 940px) / 2);
+  }
+
+  body.is-sticky-nav .header {
+    padding-bottom: 60px;
+  }
+
+  body.is-sticky-nav .header__navigation {
+    padding-inline: var(--sticky-nav-gutter);
+  }
+
+  body.is-sticky-nav .header__navigation-widgets {
+    position: fixed;
+    top: 10px;
+    right: var(--sticky-nav-gutter);
+    width: auto;
+    margin: 0;
+    padding: 0;
+    z-index: 51;
+  }
+
+  body.is-sticky-nav.admin-bar .header__navigation-widgets {
+    top: 42px;
+  }
+}
+
+@media (min-width: 1200px) {
+  body.is-sticky-nav {
+    --sticky-nav-gutter: calc((100% - 1140px) / 2);
+  }
+}
