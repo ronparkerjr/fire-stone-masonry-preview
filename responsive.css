@@ -348,3 +348,34 @@ body .header__navigation-widgets .social-icons__link:focus-visible {
 body #pg-7-1 {
   margin-bottom: 16px;
 }
+
+/* Keep the tops of the homepage value cards aligned in both rows. */
+@media (min-width: 992px) {
+  #pg-7-4 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: auto auto;
+    grid-auto-flow: column;
+    gap: 30px;
+    padding-inline: 15px;
+  }
+
+  #pg-7-4::before,
+  #pg-7-4::after {
+    display: none;
+  }
+
+  #pg-7-4 > .panel-grid-cell {
+    display: contents;
+  }
+
+  #pl-7 #pg-7-4 .so-panel {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0;
+  }
+
+  #pg-7-4 .icon-box {
+    flex: 1;
+  }
+}
