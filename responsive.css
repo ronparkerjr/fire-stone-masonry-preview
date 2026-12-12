@@ -311,7 +311,7 @@ body .header__navigation-widgets .social-icons__link:focus-visible {
 }
 
 /* Align the homepage card links within each row. */
-@media (min-width: 781px) {
+@media (min-width: 992px) {
   :is(#pg-7-0, #pg-7-1) > .panel-row-style {
     display: flex;
   }
