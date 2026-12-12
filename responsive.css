@@ -240,3 +240,15 @@ body .call-to-action .call-to-action__text {
   color: #344b5c;
   font-weight: 700;
 }
+
+/* Leave room for the menu toggle on narrow screens. */
+body .header__logo img {
+  width: min(100%, 218px);
+  height: auto;
+}
+
+@media (min-width: 992px) {
+  body .header__logo img {
+    width: min(100%, 240px);
+  }
+}
