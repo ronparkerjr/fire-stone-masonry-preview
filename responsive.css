@@ -247,3 +247,34 @@ body .call-to-action .call-to-action__text {
     margin-bottom: 18px;
   }
 }
+
+/* Keep the desktop navigation edge level across the header. */
+@media (min-width: 1200px) {
+  body .header__logo::after {
+    display: none;
+  }
+
+  body .header__widgets {
+    height: 120px;
+    padding: 37.5px 0;
+  }
+
+  body .header__navigation {
+    width: 75%;
+    margin-top: 0;
+    margin-left: 0;
+  }
+
+  body.is-sticky-nav .header__navigation {
+    width: 100%;
+  }
+
+  body .header__navigation-widgets {
+    width: 25%;
+    margin-top: 0;
+  }
+
+  body .header__container::before {
+    bottom: 60px;
+  }
+}
