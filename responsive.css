@@ -278,3 +278,18 @@ body .call-to-action .call-to-action__text {
     bottom: 60px;
   }
 }
+
+/* Give the Facebook link a clear silhouette against the navigation bar. */
+body .header__navigation-widgets .social-icons__link {
+  background-color: #fff;
+  color: #1f425d;
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px #d6e2ea;
+  font-size: 23px;
+}
+
+body .header__navigation-widgets .social-icons__link:hover,
+body .header__navigation-widgets .social-icons__link:focus-visible {
+  background-color: #eaf0f4;
+  color: #153047;
+}
