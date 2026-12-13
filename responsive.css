@@ -418,3 +418,11 @@ body #pg-7-1 {
 body .footer-bottom {
   color: #b9cbd8;
 }
+
+/* Deepen the original gray on light page backgrounds. */
+html body,
+body .main-title .main-title__secondary,
+body .breadcrumbs,
+body [role="main"] .widget_pw_icon_box .icon-box__subtitle {
+  color: #606060;
+}
