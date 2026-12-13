@@ -426,3 +426,13 @@ body .breadcrumbs,
 body [role="main"] .widget_pw_icon_box .icon-box__subtitle {
   color: #606060;
 }
+
+body .main-navigation .sub-menu > li > a {
+  color: #606060;
+}
+
+body .main-navigation .sub-menu > li > a:hover,
+body .main-navigation .sub-menu > li > a:focus-visible {
+  color: #1f425d;
+  text-decoration: underline;
+}
