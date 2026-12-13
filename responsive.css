@@ -436,3 +436,7 @@ body .main-navigation .sub-menu > li > a:focus-visible {
   color: #1f425d;
   text-decoration: underline;
 }
+
+body .testimonial__author-description {
+  color: #606060;
+}
