@@ -414,3 +414,7 @@ body #pg-7-1 {
     --sticky-nav-gutter: calc((100% - 1140px) / 2);
   }
 }
+
+body .footer-bottom {
+  color: #b9cbd8;
+}
